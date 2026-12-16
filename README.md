@@ -65,7 +65,7 @@ var vfs = require('vinyl-fs');
 var target;
 
 if (process.env['TRAVIS']) {
-	var publisher = require('gulp-frau-publisher');
+	var publisher = require('frau-publisher');
 	target = publisher.app(options)
 		.getLocation() + 'app.js';
 } else {
